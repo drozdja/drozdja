@@ -1,14 +1,13 @@
 ## Jan Drozd
 Robotics engineer working with industrial machines. 
 
+- **[meshless-ink](https://github.com/drozdja/meshless-ink)** — finds
+  candidate ink in CT scans of the Herculaneum scrolls without a mesh or
+  segmentation, and writes it back as a 3D volume. Work in progress: it does
+  not produce readable text yet.
 - **[OpenCompMech](https://github.com/drozdja/OpenCompMech)** — a
   physics-labelled dataset and generative-model testbed for 2D compliant
   mechanisms. Every design carries its boundary conditions and FEA fields.
-  
-- **[Thorium-Salt-Search](https://github.com/drozdja/Thorium-Salt-Search)** —
-  CP2K + MACE + LAMMPS workflows toward computational screening of
-  thorium-bearing molten salts. Currently at the reference-data and
-  validation stage.
 
 M.Sc. Robotics Engineering (JEMARO Erasmus Mundus double degree, University of Genoa & Keio University). Thesis: Reinforcement learning for a gyroscopically stabilized motorcycle in MuJoCo.
 <!--
